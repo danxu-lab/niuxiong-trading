@@ -1,0 +1,4 @@
+interface:
+  display_name: "笑傲牛熊交易策略"
+  short_description: "用阶段分析、30周均线、相对强度、成交量、止损和卖出纪律评估股票交易机会。"
+  default_prompt: "用笑傲牛熊交易策略帮我分析这只股票的买点、卖点、止损和仓位风险。"
