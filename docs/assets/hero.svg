@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">niuxiong-trading</title>
+  <desc id="desc">用阶段、强弱与止损，把股票决策变成一套纪律</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07111f"/><stop offset="1" stop-color="#10243a"/></linearGradient>
+    <linearGradient id="line" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#20c997"/><stop offset="1" stop-color="#f4c95d"/></linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="420" rx="28" fill="url(#bg)"/>
+  <g opacity=".12" stroke="#9fb6cc" stroke-width="1"><path d="M0 84H1200M0 168H1200M0 252H1200M0 336H1200"/><path d="M120 0V420M240 0V420M360 0V420M480 0V420M600 0V420M720 0V420M840 0V420M960 0V420M1080 0V420"/></g>
+  <g transform="translate(760 72)"><path d="M0 242 C40 236 52 206 88 212 S142 170 180 178 S235 106 274 122 S332 55 384 36" fill="none" stroke="url(#line)" stroke-width="8" stroke-linecap="round" filter="url(#glow)"/><path d="M0 282 C62 276 106 252 154 258 S238 219 302 225 S360 194 404 186" fill="none" stroke="#7c92aa" stroke-width="4" stroke-linecap="round" stroke-dasharray="10 13" opacity=".8"/><g fill="#20c997"><circle cx="88" cy="212" r="7"/><circle cx="180" cy="178" r="7"/><circle cx="274" cy="122" r="7"/><circle cx="384" cy="36" r="7"/></g><text x="12" y="330" fill="#9fb6cc" font-family="Arial, sans-serif" font-size="16" letter-spacing="2">STAGE 1 → STAGE 2 → DISCIPLINE</text></g>
+  <g font-family="Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif"><text x="74" y="112" fill="#20c997" font-size="20" font-weight="700" letter-spacing="4">CODEX SKILL · A-SHARE</text><text x="70" y="190" fill="#f4f8fb" font-size="56" font-weight="800">niuxiong-trading</text><text x="74" y="248" fill="#c9d6e2" font-size="27">用阶段、强弱与止损</text><text x="74" y="290" fill="#c9d6e2" font-size="27">把股票决策变成一套纪律</text><g transform="translate(74 332)"><rect width="136" height="40" rx="20" fill="#20c997" opacity=".16"/><text x="68" y="27" fill="#67e0ba" font-size="16" font-weight="700" text-anchor="middle">30 周均线</text><rect x="152" width="136" height="40" rx="20" fill="#f4c95d" opacity=".14"/><text x="220" y="27" fill="#f4d77f" font-size="16" font-weight="700" text-anchor="middle">相对强度</text><rect x="304" width="136" height="40" rx="20" fill="#9fb6cc" opacity=".14"/><text x="372" y="27" fill="#c9d6e2" font-size="16" font-weight="700" text-anchor="middle">触发与止损</text></g></g>
+</svg>

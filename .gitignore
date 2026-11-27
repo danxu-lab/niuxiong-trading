@@ -8,3 +8,4 @@ venv/
 output/
 *.json
 *.csv
+.pytest_cache/
