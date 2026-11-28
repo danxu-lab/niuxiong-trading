@@ -5,12 +5,12 @@
 
 **把“这只股票能不能买”，变成一套可验证、可执行、有止损的决策清单。**
 
-面向 Codex 的温斯坦式交易分析 Skill，支持 A 股单股分析、持仓复盘与候选股筛选。
+一个可用于 Codex、WorkBuddy 及其他 AI Agent/大模型工具的温斯坦式交易分析 Skill，支持 A 股单股分析、持仓复盘与候选股筛选。
 
 [![GitHub stars](https://img.shields.io/github/stars/danxu-lab/niuxiong-trading?style=flat-square&logo=github)](https://github.com/danxu-lab/niuxiong-trading/stargazers)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green?style=flat-square)](LICENSE)
 [![Python 3](https://img.shields.io/badge/python-3.9%2B-blue?style=flat-square&logo=python)](https://www.python.org/)
-[![Codex Skill](https://img.shields.io/badge/Codex-Skill-111827?style=flat-square)](SKILL.md)
+[![Agent Skill](https://img.shields.io/badge/AI_Agent-Skill-111827?style=flat-square)](SKILL.md)
 
 [快速开始](#60-秒开始) · [看一次输出](#它会给你什么) · [工作方式](#它如何工作) · [English](README_EN.md)
 </div>
@@ -32,7 +32,7 @@
 
 ## 60 秒开始
 
-### 1. 安装 Skill
+### 1. 在 Codex 中安装
 
 ```bash
 git clone https://github.com/danxu-lab/niuxiong-trading.git ~/.codex/skills/niuxiong-trading
@@ -53,6 +53,22 @@ python3 scripts/analyze_weinstein_codes.py 300502 600519
 ```
 
 > 使用其他 Agent 客户端？将整个仓库放入该客户端的 skills 目录即可；请以对方当前的 Skill 目录规范为准。
+
+## 支持哪些 AI 工具
+
+这个项目的核心是纯 Markdown 的 [`SKILL.md`](SKILL.md) 和策略参考文件，**并不依赖某一个特定大模型**。不同工具的差异主要在“如何加载这些指令”：
+
+| 工具/环境 | 接入方式 | 兼容性说明 |
+|---|---|---|
+| **Codex** | 克隆到 `~/.codex/skills/niuxiong-trading` | 可按 Skill 方式发现和加载 |
+| **WorkBuddy** | 将仓库或 `SKILL.md` 导入其 Skill/规则配置 | 具体入口和目录随客户端版本而异 |
+| **DeepSeek** | 把 `SKILL.md` 作为系统提示词/智能体指令，必要时一并上传策略参考 | DeepSeek 是模型/平台；是否能直接调用本地脚本取决于承载它的 Agent 环境 |
+| **豆包/豆包工作台** | 将 `SKILL.md` 和 `references/strategy-framework.md` 放入智能体指令或知识库 | 如果平台无法运行本地 Python，请另行提供当前行情数据 |
+| **其他支持 Agent Skills 的客户端** | 按该客户端约定导入整个目录 | 保留 `SKILL.md`、`references/` 和需要的 `scripts/` |
+| **普通大模型对话** | 粘贴 `SKILL.md` 的核心指令，再提供股票与当前数据 | 可使用分析框架，但不具备自动取数和脚本执行能力 |
+
+> [!NOTE]
+> “可使用这套 Skill 指令”不等于“所有平台都支持同一条一键安装命令”。如果工具没有本地文件或终端权限，它仍可以遵循阶段分析流程，但需要你提供有时间戳的行情数据。
 
 ## 它会给你什么
 
